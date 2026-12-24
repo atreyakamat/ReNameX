@@ -28,15 +28,15 @@ test('adds files, shows their new names and removes one', () => {
   fireEvent.change(picker, {
     target: { files: [makeFile('holiday.jpg'), makeFile('notes.txt')] },
   });
-  expect(screen.queryByText('file_1.jpg')).not.toBeNull();
-  expect(screen.queryByText('file_2.txt')).not.toBeNull();
+  expect(screen.queryByTitle('file_1.jpg')).not.toBeNull();
+  expect(screen.queryByTitle('file_2.txt')).not.toBeNull();
 
   fireEvent.change(screen.getByLabelText('Name Pattern'), { target: { value: 'trip_{index}' } });
-  expect(screen.queryByText('trip_2.txt')).not.toBeNull();
+  expect(screen.queryByTitle('trip_2.txt')).not.toBeNull();
 
   fireEvent.click(screen.getByLabelText('Remove holiday.jpg'));
-  expect(screen.queryByText('holiday.jpg')).toBeNull();
-  expect(screen.queryByText('trip_1.txt')).not.toBeNull();
+  expect(screen.queryByTitle('holiday.jpg')).toBeNull();
+  expect(screen.queryByTitle('trip_1.txt')).not.toBeNull();
 
   expect(consoleError).not.toHaveBeenCalled();
 });
