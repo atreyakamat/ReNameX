@@ -21,7 +21,7 @@ ReNameX is your all-in-one, blazing-fast file renaming powerhouse — built enti
 
 ## 🛠️ Built With
 
-- ⚛️ React 18
+- ⚛️ React 19
 - 🎨 Tailwind CSS
 - 📦 JSZip for ZIP file creation
 - 💾 FileSaver.js for download functionality
@@ -152,7 +152,7 @@ The build folder will contain the optimized production build ready for deploymen
 2. Add to package.json:
    ```json
    {
-     "homepage": "https://yourusername.github.io/ReNameX",
+     "homepage": "https://atreyakamat.github.io/ReNameX",
      "scripts": {
        "predeploy": "npm run build",
        "deploy": "gh-pages -d build"
